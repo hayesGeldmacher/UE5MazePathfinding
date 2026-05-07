@@ -1,0 +1,6 @@
+[31428:55316:0317/153817.846:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[31428:40904:0317/153818.214:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[31428:55316:0317/153818.241:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[31428:55316:0317/153823.315:WARNING:external_registry_loader_win.cc(232)] Error observing HKLM: 5
+[3796:20048:0317/153827.225:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-A7D5000A145C76ADEF8CABB8EE4B824A will be ignored
+[31428:55316:0317/154353.538:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.

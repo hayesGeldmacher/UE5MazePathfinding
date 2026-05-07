@@ -1,0 +1,10 @@
+[11100:16192:0304/153331.003:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[11100:16192:0304/153343.096:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[11344:15296:0304/153428.663:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-D67E2FFEE62853C21A31C46C6E1BB77C will be ignored
+[11100:16192:0304/164007.917:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[424:22476:0304/164018.670:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[424:7504:0304/164018.711:ERROR:ukm_database_backend.cc(146)] Failed to open UKM database: 0 database is locked
+[424:22476:0304/164018.714:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[21352:11392:0304/164024.094:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-C5ED2810EEF09FAE62C0243264F3005F will be ignored
+[13200:17032:0304/164028.786:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 31
+[424:22476:0304/164059.260:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
